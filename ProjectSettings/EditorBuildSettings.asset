@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f96833d3c3b35df4cb98a7f21c3d974a
+  - enabled: 1
+    path: Assets/Scenes/LevelMenu.unity
+    guid: 588182346ae33a643af980681bb13b52
+  - enabled: 1
+    path: Assets/Scenes/GobakSodor_Game.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/PacuJalur.unity
+    guid: cd334e27ffb2b1d44a7c1c3604567a78
+  m_configObjects: {}
